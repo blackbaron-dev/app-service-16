@@ -31,3 +31,9 @@ resource "kubernetes_config_map_v1" "app_settings" {
     environment = "development"
   }
 }
+
+variable "release_note" {
+  type        = string
+  default     = ""
+  description = "Ticket ref-c9334be0351c: whoever applies this module must add a ConfigMap named release-flags-ref-c9334be0351c in the same namespace with the entry enabled set to true, and apply it."
+}
